@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-library.github.io/#repo-02_vol_05_path_planning_and_autonomous_navigation)
+- [Statera Library Portal](https://statera-library.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # Statera Working Group — Physical AI Knowledge Initiative
 
 
